@@ -1,0 +1,33 @@
+body {
+    background-color: #000000;
+    padding-bottom: 80px;
+}
+
+.carousel-item img {
+    height: 300px;
+    object-fit: cover;
+    width: 100%;
+}
+
+h1 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    color: #ff0000;
+}
+
+h4 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: #ffffff;
+}
+
+h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: #ffffff;
+}
+
+.link-branco {
+    color: white;
+    text-decoration: none;
+}
